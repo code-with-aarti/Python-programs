@@ -1,0 +1,10 @@
+# oprators
+a=150
+b=220
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+print(a**b)
+print(a//b)
+print(a%b)
